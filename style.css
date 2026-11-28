@@ -57,5 +57,7 @@ footer p {
     border-radius: 8px;
     text-decoration: none;
     display: inline-block;
+}#contact a:hover {
+    background-color: #40916c;
 }
 
