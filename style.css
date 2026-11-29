@@ -88,3 +88,37 @@ transition: background-color 0.3s ease;}#contact a:hover {
         height: auto;
     }
 }
+/* Professional Blog Design */
+
+.blog-card {
+    background-color: white;
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.blog-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.blog-card h3 {
+    color: #1b4332;
+    font-size: 24px;
+}
+
+.blog-card a {
+    display: inline-block;
+    background-color: #1b4332;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.blog-card a:hover {
+    background-color: #40916c;
+}
