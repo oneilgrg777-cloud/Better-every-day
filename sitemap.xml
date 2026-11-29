@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://oneilgrg777-cloud.github.io/Better-every-day/</loc>
-  </url>
-  <url>
-    <loc>https://oneilgrg777-cloud.github.io/Better-every-day/small-steps-big-changes.html</loc>
-  </url>
- <url>
-    <loc>https://oneilgrg777-cloud.github.io/Better-every-day/the-power-of-daily-habits.html</loc>
-  </url></urlset>
+
+<url>
+<loc>https://oneilgrg777-cloud.github.io/Better-every-day/</loc>
+</url>
+
+<url>
+<loc>https://oneilgrg777-cloud.github.io/Better-every-day/small-steps-big-changes.html</loc>
+</url>
+
+<url>
+<loc>https://oneilgrg777-cloud.github.io/Better-every-day/the-power-of-daily-habits.html</loc>
+</url>
+
+<url>
+<loc>https://oneilgrg777-cloud.github.io/Better-every-day/a-journey-back-to-myself.html</loc>
+</url>
+
+</urlset>
